@@ -1,1 +1,0 @@
-# RegistroVentas_SOLANA
